@@ -1119,7 +1119,7 @@ definitions {
       slot_id: "hand_meridians"
       matching: ANY_ATTRIBUTE_AT_LEAST_PHASE
       phase: FREE
-      amount { value: 10 unit: QI }
+      amount { value: 14 unit: QI }
       distribution: EVEN
     }
   }
@@ -1400,7 +1400,7 @@ definitions {
     launch_projectile {
       projectile_weapon: BOW
       speed_multiplier { value: 1 unit: RATIO }
-      damage_multiplier { value: 1.2 unit: RATIO }
+      damage_multiplier { value: 1.6 unit: RATIO }
       critical: true
       piercing: 0
       spread { value: 1 unit: DEGREE }
