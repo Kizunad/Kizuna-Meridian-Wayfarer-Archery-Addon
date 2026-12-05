@@ -1,6 +1,6 @@
 # 接口与装配
 
-正式包硬依赖 `meridian_technique`、`meridian_vanilla_damage`、`meridian_human_host`。
+正式包硬依赖 `meridian_technique`、`meridian_vanilla_damage`、`meridian_human_host`、`meridian_progression`（进度成就挂在它下面）。
 模组没有入口或执行类；`custom.meridian_technique:catalogs` 声明唯一 textproto。
 与当前千里腿和破门斩保持一致，包使用 `environment: "*"`：两端需发现同一清单并注册卷轴。
 这是相对原设计“只装服务端”的装配调整，身体和射击结算仍只在服务端执行。

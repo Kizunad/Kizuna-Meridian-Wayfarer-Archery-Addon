@@ -40,7 +40,7 @@ def check_metadata(root: Path, resources: Path, failures: list[str]) -> None:
         failures.append("正式数据包必须在两端提供同一卷轴目录")
     if metadata.get("entrypoints") or metadata.get("mixins"):
         failures.append("正式数据包不得包含入口或 mixin")
-    for dependency in ("meridian_technique", "meridian_vanilla_damage", "meridian_human_host"):
+    for dependency in ("meridian_technique", "meridian_vanilla_damage", "meridian_human_host", "meridian_progression"):
         if dependency not in metadata.get("depends", {}):
             failures.append(f"缺少硬依赖：{dependency}")
     catalog_path = f"data/{NAMESPACE}/technique_catalog.txtpb"
