@@ -1,0 +1,511 @@
+{
+  "title": "technique.meridian_wayfarer.convergence",
+  "camera": {
+    "yaw": 14,
+    "pitch": 12,
+    "zoom": 0.8,
+    "focus": [
+      5.25,
+      1.6,
+      1.5
+    ]
+  },
+  "blocks": [
+    {
+      "at": [
+        1,
+        0,
+        0
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        1,
+        0,
+        1
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        1,
+        0,
+        2
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        2,
+        0,
+        0
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        2,
+        0,
+        1
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        2,
+        0,
+        2
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        3,
+        0,
+        0
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        3,
+        0,
+        1
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        3,
+        0,
+        2
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        4,
+        0,
+        0
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        4,
+        0,
+        1
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        4,
+        0,
+        2
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        5,
+        0,
+        0
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        5,
+        0,
+        1
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        5,
+        0,
+        2
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        6,
+        0,
+        0
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        6,
+        0,
+        1
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        6,
+        0,
+        2
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        7,
+        0,
+        0
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        7,
+        0,
+        1
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        7,
+        0,
+        2
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        8,
+        0,
+        0
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        8,
+        0,
+        1
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        8,
+        0,
+        2
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        9,
+        0,
+        0
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        9,
+        0,
+        1
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        9,
+        0,
+        2
+      ],
+      "state": "minecraft:smooth_stone"
+    }
+  ],
+  "actors": [
+    {
+      "id": "hero",
+      "type": "player",
+      "at": [
+        2.0,
+        1,
+        1.5
+      ],
+      "yaw": -90,
+      "main_hand": "minecraft:bow"
+    },
+    {
+      "id": "target",
+      "type": "minecraft:armor_stand",
+      "at": [
+        8.5,
+        1,
+        1.5
+      ],
+      "yaw": 90
+    }
+  ],
+  "steps": [
+    {
+      "text": "demo.meridian_wayfarer.convergence.stance",
+      "ticks": 30,
+      "actions": [
+        {
+          "do": "key",
+          "key": "key.meridian_combat.stance",
+          "label": "key.meridian_combat.stance",
+          "press_at": 0.5
+        },
+        {
+          "do": "pose",
+          "actor": "hero",
+          "driver": "player_animation",
+          "animation": "wayfarer_convergence",
+          "progress": [
+            0,
+            0
+          ],
+          "from": 0.5
+        }
+      ]
+    },
+    {
+      "text": "demo.meridian_wayfarer.convergence.press",
+      "ticks": 198,
+      "actions": [
+        {
+          "do": "key",
+          "key": "$technique_key",
+          "label": "$technique_slot",
+          "press_at": 0.051
+        },
+        {
+          "do": "pose",
+          "actor": "hero",
+          "driver": "player_animation",
+          "animation": "wayfarer_convergence",
+          "progress": [
+            0,
+            0.956
+          ],
+          "from": 0.051,
+          "to": 0.919
+        },
+        {
+          "do": "item",
+          "item": "minecraft:arrow",
+          "path": [
+            [
+              2.7,
+              2.45,
+              1.5
+            ],
+            [
+              8.3,
+              2.3,
+              1.5
+            ]
+          ],
+          "arc": 2.2,
+          "size": 0.7,
+          "from": 0.303,
+          "to": 0.384
+        },
+        {
+          "do": "highlight",
+          "box": [
+            8,
+            1,
+            1,
+            8,
+            2,
+            1
+          ],
+          "tone": "note",
+          "label": "demo.meridian_wayfarer.convergence.label.shots",
+          "from": 0.384
+        },
+        {
+          "do": "particles",
+          "kind": "spark",
+          "at": [
+            8.25,
+            2.25,
+            1.5
+          ],
+          "spread": [
+            0.15,
+            0.15,
+            0.15
+          ],
+          "count": 8,
+          "from": 0.384,
+          "to": 0.404
+        },
+        {
+          "do": "item",
+          "item": "minecraft:arrow",
+          "path": [
+            [
+              2.7,
+              2.45,
+              1.5
+            ],
+            [
+              8.3,
+              2.3,
+              1.5
+            ]
+          ],
+          "arc": 2.2,
+          "size": 0.7,
+          "from": 0.343,
+          "to": 0.424
+        },
+        {
+          "do": "highlight",
+          "box": [
+            8,
+            1,
+            1,
+            8,
+            2,
+            1
+          ],
+          "tone": "note",
+          "from": 0.424
+        },
+        {
+          "do": "particles",
+          "kind": "spark",
+          "at": [
+            8.25,
+            2.25,
+            1.5
+          ],
+          "spread": [
+            0.15,
+            0.15,
+            0.15
+          ],
+          "count": 8,
+          "from": 0.424,
+          "to": 0.444
+        },
+        {
+          "do": "item",
+          "item": "minecraft:arrow",
+          "path": [
+            [
+              2.7,
+              2.45,
+              1.5
+            ],
+            [
+              8.3,
+              2.3,
+              1.5
+            ]
+          ],
+          "arc": 2.2,
+          "size": 0.7,
+          "from": 0.384,
+          "to": 0.465
+        },
+        {
+          "do": "highlight",
+          "box": [
+            8,
+            1,
+            1,
+            8,
+            2,
+            1
+          ],
+          "tone": "note",
+          "from": 0.465
+        },
+        {
+          "do": "particles",
+          "kind": "spark",
+          "at": [
+            8.25,
+            2.25,
+            1.5
+          ],
+          "spread": [
+            0.15,
+            0.15,
+            0.15
+          ],
+          "count": 8,
+          "from": 0.465,
+          "to": 0.485
+        },
+        {
+          "do": "item",
+          "item": "minecraft:arrow",
+          "path": [
+            [
+              2.7,
+              2.45,
+              1.5
+            ],
+            [
+              8.3,
+              2.3,
+              1.5
+            ]
+          ],
+          "arc": 0.1,
+          "size": 0.7,
+          "from": 0.556,
+          "to": 0.581
+        },
+        {
+          "do": "highlight",
+          "box": [
+            8,
+            1,
+            1,
+            8,
+            2,
+            1
+          ],
+          "tone": "note",
+          "from": 0.581
+        },
+        {
+          "do": "particles",
+          "kind": "spark",
+          "at": [
+            8.25,
+            2.25,
+            1.5
+          ],
+          "spread": [
+            0.15,
+            0.15,
+            0.15
+          ],
+          "count": 8,
+          "from": 0.581,
+          "to": 0.601
+        }
+      ],
+      "detail": "demo.meridian_wayfarer.convergence.press.detail"
+    },
+    {
+      "text": "demo.meridian_wayfarer.convergence.note",
+      "detail": "demo.meridian_wayfarer.convergence.note.detail",
+      "ticks": 50,
+      "actions": []
+    }
+  ]
+}

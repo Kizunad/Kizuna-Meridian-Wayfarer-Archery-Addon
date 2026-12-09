@@ -71,3 +71,13 @@ Framework 的 `assembly.json` 以 `wayfarer-archery` 登记本仓，`fabric` 为
 `candidate: data-mod`、`runtime: mod`。
 `full-assembly.gradle` 遍历同一清单，自动装入发行包；完整装配保留 BS3D、PA 等必需依赖。
 验证代码只在 `verification/` 和 `gametest/`，不会进入正式 JAR。
+
+## 功法谱里的立体示范
+
+学会的卷在功法谱里，每式简介下面多一行「示范」，点开是一小段会动的画面：假人把这一式使一遍，标出按哪个键、什么时候出手、够得着多远。本包有示范的式：箭雨（`arrow_rain`）、弓梢（`bow_strike`）、天地同至（`convergence`）、拉空弓（`dry_draw`）、满月（`full_draw`）、横风（`gale`）、跪射（`kneeling`）、回马（`parthian`）、连珠（`pearls`）、连弩（`repeater`）。
+
+- 数据在 `assets/meridian_wayfarer/scene_demos/technique/<式名>.json`，每步的字是语言文件里的 `demo.meridian_wayfarer.<式名>.*`，中英文各一份；格式见界面框架 wiki 的 Scene-Demos。
+- 按键写 `$technique_key`，键下面的字写 `$technique_slot`：功法谱放的时候换成这一式所在槽位的键和「第 N 槽」，没装进槽时只写「这一式的槽位」。步骤文字里的 `%s` 也按同样的说法填。
+- 出手时刻、距离、冷却是照 `technique_catalog.txtpb` 写的。改了目录里这些数，示范里的时刻和文字要跟着改。
+- 假人的动作用 `player_animation` 驱动，播 Kizuna Players Animation 里这一式的动作。
+- 本包不依赖界面框架和功法谱；没装它们时这些文件没人读，不影响别的。

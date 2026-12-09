@@ -1,0 +1,461 @@
+{
+  "title": "technique.meridian_wayfarer.pearls",
+  "camera": {
+    "yaw": 14,
+    "pitch": 12,
+    "zoom": 0.8,
+    "focus": [
+      5.25,
+      1.6,
+      1.5
+    ]
+  },
+  "blocks": [
+    {
+      "at": [
+        1,
+        0,
+        0
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        1,
+        0,
+        1
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        1,
+        0,
+        2
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        2,
+        0,
+        0
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        2,
+        0,
+        1
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        2,
+        0,
+        2
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        3,
+        0,
+        0
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        3,
+        0,
+        1
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        3,
+        0,
+        2
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        4,
+        0,
+        0
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        4,
+        0,
+        1
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        4,
+        0,
+        2
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        5,
+        0,
+        0
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        5,
+        0,
+        1
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        5,
+        0,
+        2
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        6,
+        0,
+        0
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        6,
+        0,
+        1
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        6,
+        0,
+        2
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        7,
+        0,
+        0
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        7,
+        0,
+        1
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        7,
+        0,
+        2
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        8,
+        0,
+        0
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        8,
+        0,
+        1
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        8,
+        0,
+        2
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        9,
+        0,
+        0
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        9,
+        0,
+        1
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        9,
+        0,
+        2
+      ],
+      "state": "minecraft:smooth_stone"
+    }
+  ],
+  "actors": [
+    {
+      "id": "hero",
+      "type": "player",
+      "at": [
+        2.0,
+        1,
+        1.5
+      ],
+      "yaw": -90,
+      "main_hand": "minecraft:bow"
+    },
+    {
+      "id": "target",
+      "type": "minecraft:armor_stand",
+      "at": [
+        8.5,
+        1,
+        1.5
+      ],
+      "yaw": 90
+    }
+  ],
+  "steps": [
+    {
+      "text": "demo.meridian_wayfarer.pearls.stance",
+      "ticks": 30,
+      "actions": [
+        {
+          "do": "key",
+          "key": "key.meridian_combat.stance",
+          "label": "key.meridian_combat.stance",
+          "press_at": 0.5
+        },
+        {
+          "do": "pose",
+          "actor": "hero",
+          "driver": "player_animation",
+          "animation": "wayfarer_pearls",
+          "progress": [
+            0,
+            0
+          ],
+          "from": 0.5
+        }
+      ]
+    },
+    {
+      "text": "demo.meridian_wayfarer.pearls.press",
+      "ticks": 116,
+      "actions": [
+        {
+          "do": "key",
+          "key": "$technique_key",
+          "label": "$technique_slot",
+          "press_at": 0.086
+        },
+        {
+          "do": "pose",
+          "actor": "hero",
+          "driver": "player_animation",
+          "animation": "wayfarer_pearls",
+          "progress": [
+            0,
+            0.9
+          ],
+          "from": 0.086,
+          "to": 0.862
+        },
+        {
+          "do": "item",
+          "item": "minecraft:arrow",
+          "path": [
+            [
+              2.7,
+              2.45,
+              1.5
+            ],
+            [
+              8.3,
+              2.3,
+              1.5
+            ]
+          ],
+          "arc": 0.1,
+          "size": 0.7,
+          "from": 0.431,
+          "to": 0.474
+        },
+        {
+          "do": "highlight",
+          "box": [
+            8,
+            1,
+            1,
+            8,
+            2,
+            1
+          ],
+          "tone": "note",
+          "label": "demo.meridian_wayfarer.pearls.label.shots",
+          "from": 0.474
+        },
+        {
+          "do": "particles",
+          "kind": "spark",
+          "at": [
+            8.25,
+            2.25,
+            1.5
+          ],
+          "spread": [
+            0.15,
+            0.15,
+            0.15
+          ],
+          "count": 8,
+          "from": 0.474,
+          "to": 0.509
+        },
+        {
+          "do": "item",
+          "item": "minecraft:arrow",
+          "path": [
+            [
+              2.7,
+              2.45,
+              1.5
+            ],
+            [
+              8.3,
+              2.3,
+              1.5
+            ]
+          ],
+          "arc": 0.1,
+          "size": 0.7,
+          "from": 0.526,
+          "to": 0.569
+        },
+        {
+          "do": "highlight",
+          "box": [
+            8,
+            1,
+            1,
+            8,
+            2,
+            1
+          ],
+          "tone": "note",
+          "from": 0.569
+        },
+        {
+          "do": "particles",
+          "kind": "spark",
+          "at": [
+            8.25,
+            2.25,
+            1.5
+          ],
+          "spread": [
+            0.15,
+            0.15,
+            0.15
+          ],
+          "count": 8,
+          "from": 0.569,
+          "to": 0.603
+        },
+        {
+          "do": "item",
+          "item": "minecraft:arrow",
+          "path": [
+            [
+              2.7,
+              2.45,
+              1.5
+            ],
+            [
+              8.3,
+              2.3,
+              1.5
+            ]
+          ],
+          "arc": 0.1,
+          "size": 0.7,
+          "from": 0.621,
+          "to": 0.664
+        },
+        {
+          "do": "highlight",
+          "box": [
+            8,
+            1,
+            1,
+            8,
+            2,
+            1
+          ],
+          "tone": "note",
+          "from": 0.664
+        },
+        {
+          "do": "particles",
+          "kind": "spark",
+          "at": [
+            8.25,
+            2.25,
+            1.5
+          ],
+          "spread": [
+            0.15,
+            0.15,
+            0.15
+          ],
+          "count": 8,
+          "from": 0.664,
+          "to": 0.698
+        }
+      ],
+      "detail": "demo.meridian_wayfarer.pearls.press.detail"
+    },
+    {
+      "text": "demo.meridian_wayfarer.pearls.note",
+      "detail": "demo.meridian_wayfarer.pearls.note.detail",
+      "ticks": 50,
+      "actions": []
+    }
+  ]
+}
